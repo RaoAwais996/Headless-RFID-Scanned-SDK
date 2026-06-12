@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 外部存储根目录（如 /sdcard/） -->
+    <external-path name="external_root" path="." />
+
+    <!-- 应用私有外部存储目录（如 /sdcard/Android/data/包名/files/） -->
+    <external-files-path name="external_files" path="." />
+
+    <!-- 应用私有内部存储目录（如 /data/data/包名/files/） -->
+    <files-path name="internal_files" path="." />
+
+    <!-- 缓存目录（如 /data/data/包名/cache/） -->
+    <cache-path name="cache_files" path="." />
+</paths>

@@ -1,0 +1,4 @@
+include ':app'
+include ':ReaderFinderLib'
+include ':UHFReaderLib'
+rootProject.name = "UnionUHFReader"

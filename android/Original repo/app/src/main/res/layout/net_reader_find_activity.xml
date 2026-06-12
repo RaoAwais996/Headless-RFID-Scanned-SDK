@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tab_settings_page"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grey_300" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:gravity="center">
+            <Button
+                android:id="@+id/btn_start_reader_finder"
+                style="?android:attr/buttonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/button_background"
+                android:text="启动"
+                android:textAllCaps="false"
+                android:focusable="true"
+                android:focusableInTouchMode="true"/>
+            <Button
+                android:id="@+id/btn_stop_reader_finder"
+                style="?android:attr/buttonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/button_background"
+                android:layout_marginStart="10dp"
+                android:text="停止"
+                android:textAllCaps="false"/>
+            <Button
+                android:id="@+id/btn_discovery_reader"
+                style="?android:attr/buttonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/button_background"
+                android:text="搜索"
+                android:textAllCaps="false"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:elevation="3dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:layout_marginTop="10dp"
+            android:background="@android:color/white"
+            android:gravity="center"
+            android:orientation="horizontal" >
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.5"
+                android:gravity="center"
+                android:scaleType="centerInside"
+                android:text="序号"
+                android:textColor="@color/grey_800" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:scaleType="centerInside"
+                android:text="名称"
+                android:textColor="@color/grey_800" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:scaleType="centerInside"
+                android:text="版本"
+                android:textColor="@color/grey_800" />
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:scaleType="centerInside"
+                android:text="IP"
+                android:textColor="@color/grey_800" />
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:scaleType="centerInside"
+                android:text="MAC"
+                android:textColor="@color/grey_800" />
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:scaleType="centerInside"
+                android:text="网络模式"
+                android:textColor="@color/grey_800" />
+        </LinearLayout>
+
+        <ListView
+            android:id="@+id/lv_finder_report_reader"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:background="@color/grey_200"
+            android:clickable="true"
+            android:divider="@color/grey_300"
+            android:dividerHeight="1px"
+            android:scrollbars="horizontal"
+            android:choiceMode="singleChoice"
+            tools:ignore="NestedScrolling" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="5dp"
+            android:background="@android:color/white"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:text="网络参数"
+                android:textColor="@color/colorAccent"
+                android:textSize="18sp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1px"
+                android:background="@color/grey_300"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="10dp"
+                    android:text="  本地"
+                    android:textColor="@color/colorAccent"
+                    android:textSize="16sp"/>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1px"
+                    android:background="@color/grey_300"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="5dp">
+                    <CheckBox
+                        android:id="@+id/chk_enable_dhcp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="启用DHCP"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:layout_marginStart="10dp"
+                        android:text="IP"
+                        android:textSize="14sp"
+                        android:textColor="@color/colorBlack"/>
+                    <EditText android:id="@+id/edt_reader_ip"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        android:background="@color/grey_100"
+                        android:gravity="center_vertical"
+                        android:text=""
+                        android:maxLength="15"
+                        android:autofillHints="IP地址"
+                        android:inputType="text" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:layout_marginStart="10dp"
+                        android:text="掩码"
+                        android:textSize="14sp"
+                        android:textColor="@color/colorBlack"/>
+                    <EditText android:id="@+id/edt_mask"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        android:background="@color/grey_100"
+                        android:gravity="center_vertical"
+                        android:text=""
+                        android:maxLength="15"
+                        android:inputType="text" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:layout_marginStart="10dp"
+                        android:text="网关"
+                        android:textSize="14sp"
+                        android:textColor="@color/colorBlack"/>
+                    <EditText android:id="@+id/edt_gateway"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        android:background="@color/grey_100"
+                        android:gravity="center_vertical"
+                        android:text=""
+                        android:maxLength="15"
+                        android:inputType="text" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:layout_marginStart="10dp"
+                        android:text="端口"
+                        android:textSize="14sp"
+                        android:textColor="@color/colorBlack"/>
+                    <EditText android:id="@+id/edt_port"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        android:background="@color/grey_100"
+                        android:gravity="center_vertical"
+                        android:inputType="number"
+                        android:text=""
+                        android:maxLength="5"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:layout_marginStart="10dp"
+                        android:text="网络模式"
+                        android:textSize="14sp"
+                        android:textColor="@color/colorBlack"/>
+                    <Spinner
+                        android:id="@+id/spinner_net_mode"
+                        android:layout_width="150dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:entries="@array/net_mode_list"
+                        />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp">
+
+                <TextView android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:padding="10dp"
+                    android:text="  远端"
+                    android:textColor="@color/colorAccent"
+                    android:textSize="16sp"/>
+
+                <View android:layout_width="match_parent"
+                    android:layout_height="1px"
+                    android:background="@color/grey_300"/>
+
+                <LinearLayout android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="5dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:layout_marginStart="10dp"
+                        android:text="服务器IP"
+                        android:textSize="14sp"
+                        android:textColor="@color/colorBlack"/>
+                    <EditText android:id="@+id/edt_server_ip"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        android:background="@color/grey_100"
+                        android:gravity="center_vertical"
+                        android:text=""
+                        android:maxLength="15"
+                        android:inputType="text" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:layout_marginStart="10dp"
+                        android:text="服务器端口"
+                        android:textSize="14sp"
+                        android:textColor="@color/colorBlack"/>
+                    <EditText android:id="@+id/edt_server_port"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_marginStart="5dp"
+                        android:background="@color/grey_100"
+                        android:gravity="center_vertical"
+                        android:inputType="number"
+                        android:text=""
+                        android:maxLength="5"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="right">
+                <Button
+                    android:id="@+id/btn_get_reader_net_config"
+                    style="?android:attr/buttonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/button_background"
+                    android:text="获取"
+                    android:textAllCaps="false"/>
+                <Button
+                    android:id="@+id/btn_set_reader_net_config"
+                    style="?android:attr/buttonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/button_background"
+                    android:layout_marginStart="10dp"
+                    android:text="设置"
+                    android:textAllCaps="false"/>
+                <Button
+                    android:id="@+id/btn_restart_reader"
+                    style="?android:attr/buttonStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="5dp"
+                    android:background="@drawable/button_background"
+                    android:text="重启"
+                    android:textAllCaps="false"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp">
+            <Button
+                android:id="@+id/btn_confirm"
+                style="?android:attr/buttonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/button_background"
+                android:text="确定"
+                android:textAllCaps="false"/>
+            <Button
+                android:id="@+id/btn_cancel"
+                style="?android:attr/buttonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/button_background"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="5dp"
+                android:text="取消"
+                android:textAllCaps="false"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="reader_role_list">
+        <item>Server</item>
+        <item>Client</item>
+    </string-array>
+
+    <!-- Communication -->
+    <string-array name="connect_mode_list">
+        <item>Uart</item>
+        <item>Network</item>
+    </string-array>
+
+    <string-array name="baud_list">
+        <item>230400</item>
+        <item>115200</item>
+        <item>57600</item>
+        <item>38400</item>
+        <item>19200</item>
+        <item>9600</item>
+        <item>4800</item>
+    </string-array>
+
+    <string-array name="bank_list">
+        <item>Reserve</item>
+        <item>EPC</item>
+        <item>TID</item>
+        <item>User</item>
+    </string-array>
+
+    <string-array name="dwell_time_list">
+        <item>3000</item>
+        <item>2000</item>
+        <item>1500</item>
+        <item>1000</item>
+        <item>500</item>
+        <item>300</item>
+        <item>200</item>
+        <item>100</item>
+    </string-array>
+    <string-array name="power_list">
+        <item>33</item>
+        <item>32</item>
+        <item>31</item>
+        <item>30</item>
+        <item>29</item>
+        <item>28</item>
+        <item>27</item>
+        <item>26</item>
+        <item>25</item>
+        <item>24</item>
+        <item>23</item>
+        <item>22</item>
+        <item>21</item>
+        <item>20</item>
+        <item>19</item>
+        <item>18</item>
+        <item>17</item>
+        <item>16</item>
+        <item>15</item>
+        <item>14</item>
+        <item>13</item>
+        <item>12</item>
+        <item>11</item>
+        <item>10</item>
+        <item>9</item>
+        <item>8</item>
+        <item>7</item>
+        <item>6</item>
+        <item>5</item>
+    </string-array>
+    <string-array name="lock_type_list">
+        <item>开放</item>
+        <item>永久开放</item>
+        <item>锁定</item>
+        <item>永久锁定</item>
+    </string-array>
+
+    <string-array name="lock_bank_list">
+        <item>Kill Password</item>
+        <item>Access Password</item>
+        <item>EPC Memory</item>
+        <item>TID Memory</item>
+        <item>User Memory</item>
+    </string-array>
+
+    <string-array name="link_frequency_list">
+        <item>0 : DSB_ASK/M0/40kHz</item>
+        <item>1 : PR_ASK/M2/250kHz</item>
+        <item>2 : PR_ASK/M2/300kHz</item>
+        <item>3 : DSB_ASK/M0/400kHz</item>
+        <item>4 : DSB_ASK/M0/640kHz</item>
+    </string-array>
+
+    <string-array name="query_target_list">
+        <item>A</item>
+        <item>B</item>
+    </string-array>
+    <string-array name="query_session_list">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+    <string-array name="query_select_list">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <string-array name="q_value_mode_list">
+        <item>Fixed</item>
+        <item>Dynamic</item>
+    </string-array>
+
+    <string-array name="work_mode_list">
+        <item>命令模式</item>
+        <item>自动模式</item>
+        <item>触发模式</item>
+    </string-array>
+
+    <string-array name="communication_mode_list">
+        <item>RJ45</item>
+        <item>RS232</item>
+        <item>RS485</item>
+        <item>WG</item>
+        <item>WIFI</item>
+        <item>GPRS</item>
+        <item>USB</item>
+    </string-array>
+    
+    <string-array name="auto_read_bank_list">
+        <item>EPC</item>
+        <item>TID</item>
+        <item>EPC+TID</item>
+        <item>USER</item>
+        <item>EPC+USER</item>
+    </string-array>
+
+    <string-array name="wifi_ip_mode_list">
+        <item>静态</item>
+        <item>DHCP</item>
+    </string-array>
+
+    <string-array name="wifi_socket_mode_list">
+        <item>TCP Client</item>
+        <item>TCP Server</item>
+    </string-array>
+
+    <string-array name="gprs_socket_protocol_list">
+        <item>TCP</item>
+        <item>UDP</item>
+    </string-array>
+
+    <string-array name="gprs_apn_auth_list">
+        <item>None</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP+CHAP</item>
+    </string-array>
+
+    <string-array name="wg_protocol_format_list">
+        <item>韦根26</item>
+        <item>韦根34</item>
+    </string-array>
+
+    <string-array name="net_mode_list">
+        <item>Tcp Client</item>
+        <item>Tcp Server</item>
+    </string-array>
+
+    <string-array name="product_type_list">
+        <item>S</item>
+        <item>G</item>
+    </string-array>
+
+</resources>

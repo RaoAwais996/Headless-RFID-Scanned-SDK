@@ -1,0 +1,93 @@
+import java.util.logging.XMLFormatter
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    compileSdkVersion 30
+    namespace 'com.jiayuan.casher'
+    defaultConfig {
+        ndk {
+            // 设置支持的SO库架构
+            abiFilters 'armeabi-v7a', 'arm64-v8a','x86' // , 'arm64-v8a' //, 'x86', 'armeabi-v7a', 'x86_64', 'arm64-v8a'
+        }
+        applicationId "com.jiayuan.casher"
+        minSdkVersion 23
+        //noinspection ExpiredTargetSdkVersion
+        targetSdkVersion 30
+        versionCode 87
+        versionName "8.7"
+       /* testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"*/
+    }
+    dataBinding {
+        enabled = true
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    signingConfigs {
+        release {
+            storeFile file('jiayuan')
+            storePassword '3621992'
+            keyAlias 'jiayuan'
+            keyPassword '3621992'
+            v2SigningEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.2.0'
+    implementation 'com.google.android.material:material:1.2.1'
+    implementation 'androidx.core:core-ktx:1.6.0' // 请使用最新的版本号
+    //noinspection GradleCompatible
+    implementation 'com.android.support:support-compat:28.0.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.0.4'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    implementation 'org.jetbrains:annotations:15.0'
+    implementation fileTree(dir: 'libs', include: ['*.aar', '*.jar'], exclude: [])
+    implementation files('src\\main\\jniLibs\\brightekjar1.6.jar')
+    implementation files('src\\main\\jniLibs\\core-3.3.3.jar')
+    implementation files('src\\main\\jniLibs\\whdrawlabel1.1.jar')
+    implementation files('src\\main\\jniLibs\\whotherlib1.2.jar')
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.2'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.3.0'
+    implementation 'com.orhanobut:logger:2.2.0'
+    implementation 'org.greenrobot:eventbus:3.2.0'
+    implementation 'com.yanzhenjie:permission:2.0.0-rc4'
+    // 添加 FastJson 依赖
+    implementation 'com.alibaba:fastjson:1.2.83' // 在这里你可以根据需要选用最新版本
+    //okgo网络请求
+    //必须使用
+    implementation 'com.lzy.net:okgo:3.0.4'
+    implementation 'com.lzy.net:okrx2:2.0.2'
+    implementation 'com.lzy.net:okserver:2.0.5'
+    implementation 'com.google.code.gson:gson:2.8.6'
+    //图片加载框架
+    implementation 'com.github.bumptech.glide:glide:4.15.0'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.15.0'
+    /*弹窗*/
+    implementation 'com.google.android.material:material:1.4.0'
+    implementation 'androidx.recyclerview:recyclerview:1.2.1'
+    implementation 'com.github.li-xiaojun:XPopup:2.10.0'
+    //tcp
+    implementation group: 'io.netty', name: 'netty-all', version: '4.1.31.Final'
+    // MQTT 核心依赖
+    implementation 'org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.2.5'
+    // Android 专用的 MQTT 服务依赖
+    implementation 'org.eclipse.paho:org.eclipse.paho.android.service:1.1.1'
+    //android tts
+    // TensorFlow Lite（必选）
+    //implementation 'org.tensorflow:tensorflow-lite:0.0.0-nightly-SNAPSHOT'
+   // implementation 'org.tensorflow:tensorflow-lite-select-tf-ops:0.0.0-nightly-SNAPSHOT'
+}

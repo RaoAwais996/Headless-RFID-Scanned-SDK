@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.jiayuan.casher">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"
+        tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- 添加前台服务权限 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- Android 14+ 需指定前台服务类型 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_ACCESSIBILITY" />
+    <!-- 1. 保持 CPU 唤醒（核心） -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- 2. 检测网络状态，断网后重连 -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- 3. Android 10+ 后台网络权限（高版本适配） -->
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+    <!-- 忽略电池优化权限 -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-sdk
+        tools:overrideLibrary="com.eralink.uhfreaderlib" />
+    <application
+        android:name="com.eralink.unionuhfreader.MyApplication"
+        android:icon="@mipmap/logo"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/logo"
+        android:supportsRtl="true"
+        android:exported="true"
+        android:theme="@style/AppTheme">
+        <activity android:name="com.eralink.unionuhfreader.MainActivity"
+            tools:ignore="Instantiatable">
+
+        </activity>
+
+        <activity android:name="com.eralink.unionuhfreader.NetReaderFindActivity"
+            android:theme="@style/DarkActionBarTheme"
+            android:label="读写器查找器"
+            tools:ignore="Instantiatable">
+        </activity>
+        <activity android:name="com.eralink.unionuhfreader.ui.LoginActivity"
+            android:windowSoftInputMode="adjustUnspecified|stateHidden"
+            android:configChanges="orientation|keyboardHidden"
+            tools:ignore="Instantiatable">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name="com.eralink.unionuhfreader.ui.WelcomeActivity" />
+        <activity android:name="com.eralink.unionuhfreader.ui.MemberActivity" />
+        <activity android:name="com.eralink.unionuhfreader.ui.ReadActivity" />
+        <activity android:name="com.eralink.unionuhfreader.ui.ScanPayActivity"
+            android:launchMode="singleInstance"/>
+        <activity android:name="com.eralink.unionuhfreader.ui.ManualCasherActivity" />
+        <activity android:name="com.eralink.unionuhfreader.ui.ManualSettlePlateformActivity"
+            android:windowSoftInputMode="adjustUnspecified|stateHidden"
+            android:configChanges="orientation|keyboardHidden"/>
+        <activity android:name="com.eralink.unionuhfreader.ui.SettingActivity" />
+        <activity android:name="com.eralink.unionuhfreader.ui.OrderActivity" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.jiayuan.casher.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <!-- 注册设备管理员接收器 -->
+        <receiver
+            android:name="com.eralink.unionuhfreader.base.MyDeviceAdminReceiver"
+            android:permission="android.permission.BIND_DEVICE_ADMIN">
+            <meta-data
+                android:name="android.app.device_admin"
+                android:resource="@xml/device_admin" /> <!-- 关联权限配置文件 -->
+            <intent-filter>
+                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="com.eralink.unionuhfreader.base.InstallResultReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <!-- 监听新应用安装 -->
+                <action android:name="android.intent.action.PACKAGE_ADDED" />
+                <!-- 监听应用更新（覆盖安装） -->
+                <action android:name="android.intent.action.PACKAGE_REPLACED" />
+                <!-- 监听应用卸载（可选） -->
+                <action android:name="android.intent.action.PACKAGE_REMOVED" />
+                <!-- 必须指定数据 scheme 为 "package" -->
+                <data android:scheme="package" />
+            </intent-filter>
+        </receiver>
+        <!-- 无障碍服务声明 -->
+        <!--<service
+            android:name="com.eralink.unionuhfreader.service.UpdateAccessibilityService"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:foregroundServiceType="dataSync|connectedDevice">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>-->
+        <service android:name="com.eralink.unionuhfreader.mqtt.MqttService"
+            android:foregroundServiceType="dataSync|connectedDevice"
+            android:exported="false"/>
+        <service
+            android:name="org.eclipse.paho.android.service.MqttService"
+            android:exported="false" /> <!-- Android 16 建议设为 false，避免外部调用 -->
+    </application>
+
+</manifest>

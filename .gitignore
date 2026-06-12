@@ -1,0 +1,19 @@
+.DS_Store
+.cursor/
+.idea/
+
+# Android build outputs
+*.apk
+*.ap_
+*.dex
+*.class
+build/
+.gradle/
+local.properties
+*.iml
+.externalNativeBuild/
+captures/
+.navigation/
+out/
+bin/
+gen/

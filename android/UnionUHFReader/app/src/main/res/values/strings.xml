@@ -1,0 +1,162 @@
+<resources>
+    <string name="app_name">RFID Scanner</string>
+    <string name="tab_read_page">Reader</string>
+    <string name="tab_inventory_page">Inventory</string>
+    <string name="tab_setting_page">Settings</string>
+
+    <string name="ip">IP:</string>
+    <string name="port">Port:</string>
+    <string name="uart">Uart:</string>
+    <string name="baud">Baud:</string>
+
+    <string name="communication_type">Communication</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="information">Information</string>
+    <string name="firmware_version">Firmware version: %s.</string>
+    <!-- Communication -->
+
+    <string name="err_unknown">Unknown reason.</string>
+    <string name="err_no_error">Request was successful.</string>
+    <string name="err_not_opened">Reader not opened.</string>
+    <string name="err_opened_failed">Reader not opened.</string>
+    <string name="err_bad_arg">Bad parameters.</string>
+    <string name="err_communication_error">Communication error.</string>
+    <string name="err_already_opened">Reader opened already.</string>
+    <string name="err_timeout">Timed out.</string>
+    <string name="err_need_retry">Retry later.</string>
+    <string name="err_request_failed">Request failed.</string>
+    <string name="err_bad_response">Bad response.</string>
+    <string name="err_bad_report">Bad report.</string>
+    <string name="err_wait_no_response">Wait no response.</string>
+    <string name="err_insufficient_input_buffer">Input buffer insufficient.</string>
+
+
+    <!-- Inventory -->
+    <string name="elapsed_time">Elapsed time</string>
+    <string name="tag_report_rate">Rate(/s)</string>
+    <string name="tag_number">Tag Number</string>
+    <string name="tag_report_total_number">Tag Report Total Number</string>
+    <string name="sequence">No.</string>
+    <string name="ant">Ant</string>
+    <string name="counter">Counter</string>
+    <string name="merge_ants">Merge ants</string>
+    <string name="not_merge_ants">Not merge ants</string>
+    <string name="inventory_once">Inventory once</string>
+    <string name="inventory">Inventory</string>
+    <string name="stop_inventory">Stop</string>
+    <string name="clear">Clear</string>
+    <!-- Inventoyr -->
+
+    <!-- Setting -->
+    <string name="ant_config">Ant Config</string>
+    <string name="ant1">Ant 1</string>
+    <string name="ant2">Ant 2</string>
+    <string name="ant3">Ant 3</string>
+    <string name="ant4">Ant 4</string>
+    <string name="ant5">Ant 5</string>
+    <string name="ant6">Ant 6</string>
+    <string name="ant7">Ant 7</string>
+    <string name="ant8">Ant 8</string>
+    <string name="ant9">Ant 9</string>
+    <string name="ant10">Ant 10</string>
+    <string name="ant11">Ant 11</string>
+    <string name="ant12">Ant 12</string>
+    <string name="ant13">Ant 13</string>
+    <string name="ant14">Ant 14</string>
+    <string name="ant15">Ant 15</string>
+    <string name="ant16">Ant 16</string>
+    <string name="ant17">Ant 17</string>
+    <string name="ant18">Ant 18</string>
+    <string name="ant19">Ant 19</string>
+    <string name="ant20">Ant 20</string>
+    <string name="ant21">Ant 21</string>
+    <string name="ant22">Ant 22</string>
+    <string name="ant23">Ant 23</string>
+    <string name="ant24">Ant 24</string>
+    <string name="ant25">Ant 25</string>
+    <string name="ant26">Ant 26</string>
+    <string name="ant27">Ant 27</string>
+    <string name="ant28">Ant 28</string>
+    <string name="ant29">Ant 29</string>
+    <string name="ant30">Ant 30</string>
+    <string name="ant31">Ant 31</string>
+    <string name="ant32">Ant 32</string>
+
+    <string name="dwell_time">Dwell Time(ms)</string>
+    <string name="out_power">Out Power(dBm)</string>
+
+
+    <string name="get_ant_config">Get</string>
+    <string name="set_ant_config">Set</string>
+    <string name="clear_ant_config">Clear</string>
+
+    <string name="mac_register">MAC Register</string>
+    <string name="oem_register">OEM Register</string>
+    <string name="register_address">Address</string>
+    <string name="register_value">Value</string>
+    <string name="register_address_value_hint">hex string</string>
+    <string name="register_address_hint">Register address can\'t be empty.</string>
+    <string name="register_value_hint">Register value can\'t be empty.</string>
+    <string name="read_register">Read</string>
+    <string name="write_register">Write</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="company_code">company code:</string>
+    <string name="account_tip">Account:</string>
+    <string name="password_tip">Password:</string>
+    <string name="code_tip">company code</string>
+    <string name="inputaccount">please input account</string>
+    <string name="inputpassword">>please input password</string>
+    <string name="login">LOGIN</string>
+    <string name="bohang">bohang</string>
+    <string name="account_not_null">account not empty</string>
+    <string name="password_not_null">password not empty</string>
+    <string name="hello">Hello</string>
+    <string name="wc_name">welcome into Self-checkout system</string>
+    <string name="gotojs">start casher</string>
+    <string name="start_js">start auto casher</string>
+    <string name="tips_cancel">cancel</string>
+    <string name="tips_confirm">confir</string>
+    <string name="shop_car_vip_pay_tips">Enter membership number or scan membership code</string>
+    <string name="connect_reader">Connect card reader</string>
+    <string name="cashiername">Device not registered in system. Please contact administrator.</string>
+    <string name="accessibility_service_desc">Assist with automatic app update installation by simulating clicks on the Install button.</string>
+    <string name="logintitle">AI Retial-Cashierless Supermarket</string>
+    <string name="manucasher">Self-checkout counter</string>
+    <string name="ManualCheckout">Manual Checkout</string>
+    <string name="store">store</string>
+    <string name="settings">settings</string>
+    <string name="server_address">server url:</string>
+    <string name="open">open</string>
+    <string name="close">close</string>
+    <string name="onecard">one card:</string>
+    <string name="tcp_read">TCP read:</string>
+    <string name="printmarch">print:</string>
+    <string name="exittime">casher_timeout(m):</string>
+    <string name="config">OK</string>
+    <string name="connect_print_success">print connect success</string>
+    <string name="print_connect_err">print connect error</string>
+    <string name="checkupdate">check update</string>
+    <string name="loyout">logout</string>
+    <string name="rradtip">After adding the items, please click the Pay Now button below to complete your payment.</string>
+    <string name="cancelpay">cancel payment</string>
+    <string name="totalcount">totalcount:</string>
+    <string name="totalmoney">totalmoney：</string>
+    <string name="exit">exit</string>
+    <string name="readproduct">read rfid</string>
+    <string name="gottopay">goto pay</string>
+    <string name="pay">pay</string>
+    <string name="payTip">Please align the QR code with the scanning area.</string>
+    <string name="paytype">We support the following payment methods.</string>
+    <string name="payqrcodetip">Please show your WeChat or Alipay payment code and scan it at the reader.</string>
+    <string name="paymoney">money:</string>
+    <string name="cancelpaybtn">CANCEL</string>
+    <string name="noproduct">No corresponding items found in this store.</string>
+    <string name="searchproduct">search product....</string>
+    <string name="daojishi">Countdown:</string>
+    <string name="productnotempty">product not empty</string>
+    <string name="youhui">youhui:</string>
+    <!-- Setting -->
+
+</resources>

@@ -1,0 +1,1 @@
+D:\博航电子销售SOP\10_设计_软件编写\02_RFID\自助收银机软件\android20260509.v01\android\UnionUHFReader\app\src\main\java\com\eralink\unionuhfreader\ui

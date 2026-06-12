@@ -1,0 +1,53 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    compileSdkVersion 30
+    namespace 'com.jiayuan.casher'
+    defaultConfig {
+        ndk {
+            abiFilters 'armeabi-v7a', 'arm64-v8a', 'x86'
+        }
+        applicationId "com.oddball.rfidscanner"
+        minSdkVersion 23
+        targetSdkVersion 30
+        versionCode 95
+        versionName "8.8-scanner-v10"
+    }
+    signingConfigs {
+        release {
+            storeFile file('../store/jiayuan.jks')
+            storePassword '3621992'
+            keyAlias 'jiayuan'
+            keyPassword '3621992'
+            // v1 for the Android 7.1 kiosk, v2 required by Android 11+ at targetSdk 30
+            v1SigningEnabled true
+            v2SigningEnabled true
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.release
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    implementation project(':UHFReaderLib')
+    implementation 'androidx.appcompat:appcompat:1.2.0'
+    implementation 'androidx.core:core-ktx:1.6.0'
+    // UHFReaderLib.aar excluded: prebuilt duplicate of the :UHFReaderLib module (same
+    // android.serialport.* classes) — release dex merge fails if both are on the classpath.
+    implementation fileTree(dir: 'libs', include: ['*.aar', '*.jar'], exclude: ['UHFReaderLib.aar'])
+    implementation 'com.lzy.net:okgo:3.0.4'
+    implementation 'com.google.code.gson:gson:2.8.6'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.9.2'
+}

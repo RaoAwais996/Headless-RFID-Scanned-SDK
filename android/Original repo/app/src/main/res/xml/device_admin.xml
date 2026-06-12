@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <!-- 声明需要的权限（根据需求添加） -->
+        <limit-password /> <!-- 限制密码复杂度 -->
+        <watch-login /> <!-- 监控登录尝试 -->
+        <reset-password /> <!-- 重置设备密码 -->
+        <force-lock /> <!-- 强制锁屏 -->
+        <wipe-data /> <!-- 清除数据（恢复出厂设置） -->
+        <install-packages /> <!-- 静默安装应用（仅设备所有者可用） -->
+        <uninstall-packages /> <!-- 静默卸载应用（仅设备所有者可用） -->
+    </uses-policies>
+</device-admin>

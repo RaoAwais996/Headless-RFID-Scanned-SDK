@@ -1,0 +1,165 @@
+<resources>
+    <string name="app_name">易佰收银系统</string>
+    <string name="tab_read_page">读写器</string>
+    <string name="tab_inventory_page">盘点</string>
+    <string name="tab_setting_page">设置</string>
+
+    <!-- Communication -->
+    <string-array name="connect_mode_list">
+        <item>串口</item>
+        <item>网络</item>
+    </string-array>
+
+    <string name="ip">IP：</string>
+    <string name="port">端口：</string>
+    <string name="uart">串口：</string>
+    <string name="baud">波特率：</string>
+
+    <string name="communication_type">通讯方式</string>
+    <string name="connect">连接</string>
+    <string name="disconnect">断开</string>
+    <string name="information">设备信息</string>
+    <string name="firmware_version">设备版本信息：%s。</string>
+    <!-- Communication -->
+
+    <string name="err_unknown">未知原因。</string>
+    <string name="err_no_error">请求成功。</string>
+    <string name="err_not_opened">读写器未打开。</string>
+    <string name="err_opened_failed">读写器打开失败。</string>
+    <string name="err_bad_arg">参数非法。</string>
+    <string name="err_communication_error">读写器通讯错误。</string>
+    <string name="err_already_opened">读写器已打开。</string>
+    <string name="err_timeout">操作超时。</string>
+    <string name="err_need_retry">请稍候重试。</string>
+    <string name="err_request_failed">请求失败。</string>
+    <string name="err_bad_response">非期望响应。</string>
+    <string name="err_bad_report">非期望上报。</string>
+    <string name="err_wait_no_response">没有等到响应。</string>
+    <string name="err_insufficient_input_buffer">输入缓冲区空间不足。</string>
+
+    <!-- Inventory -->
+    <string name="elapsed_time">经过时间</string>
+    <string name="tag_report_rate">速度(个/秒)</string>
+    <string name="tag_number">标签数量(个)</string>
+    <string name="tag_report_total_number">标签上报总次数</string>
+    <string name="sequence">序号</string>
+    <string name="ant">天线</string>
+    <string name="counter">计数</string>
+    <string name="merge_ants">合并天线</string>
+    <string name="not_merge_ants">不合并天线</string>
+    <string name="inventory_once">盘点一次</string>
+    <string name="inventory">连续盘点</string>
+    <string name="stop_inventory">停止盘点</string>
+    <string name="clear">清除</string>
+    <!-- Inventory -->
+
+    <!-- Setting -->
+    <string name="ant_config">天线配置</string>
+    <string name="ant1">天线1</string>
+    <string name="ant2">天线2</string>
+    <string name="ant3">天线3</string>
+    <string name="ant4">天线4</string>
+    <string name="ant5">天线5</string>
+    <string name="ant6">天线6</string>
+    <string name="ant7">天线7</string>
+    <string name="ant8">天线8</string>
+    <string name="ant9">天线9</string>
+    <string name="ant10">天线10</string>
+    <string name="ant11">天线11</string>
+    <string name="ant12">天线12</string>
+    <string name="ant13">天线13</string>
+    <string name="ant14">天线14</string>
+    <string name="ant15">天线15</string>
+    <string name="ant16">天线16</string>
+    <string name="ant17">天线17</string>
+    <string name="ant18">天线18</string>
+    <string name="ant19">天线19</string>
+    <string name="ant20">天线20</string>
+    <string name="ant21">天线21</string>
+    <string name="ant22">天线22</string>
+    <string name="ant23">天线23</string>
+    <string name="ant24">天线24</string>
+    <string name="ant25">天线25</string>
+    <string name="ant26">天线26</string>
+    <string name="ant27">天线27</string>
+    <string name="ant28">天线28</string>
+    <string name="ant29">天线29</string>
+    <string name="ant30">天线30</string>
+    <string name="ant31">天线31</string>
+    <string name="ant32">天线32</string>
+
+    <string name="dwell_time">驻留时间（毫秒）</string>
+    <string name="out_power">输出功率（dBm）</string>
+
+    <string name="get_ant_config">获取</string>
+    <string name="set_ant_config">设置</string>
+    <string name="clear_ant_config">清空</string>
+
+    <string name="mac_register">MAC寄存器</string>
+    <string name="oem_register">OEM寄存器</string>
+    <string name="register_address">地址</string>
+    <string name="register_value">值</string>
+    <string name="register_address_value_hint">十六进制字符串</string>
+    <string name="register_address_hint">寄存器地址不能为空。</string>
+    <string name="register_value_hint">寄存器值不能为空。</string>
+    <string name="read_register">读</string>
+    <string name="write_register">写</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="company_code">公司编号:</string>
+    <string name="account_tip">账  号:</string>
+    <string name="password_tip">密  码:</string>
+    <string name="code_tip">请输入公司编号</string>
+    <string name="inputaccount">请输入账号</string>
+    <string name="inputpassword">请输入密码</string>
+    <string name="login">登  录</string>
+    <string name="bohang">博航收银系统</string>
+    <string name="account_not_null">账号不能为空</string>
+    <string name="password_not_null">密码不能为空</string>
+    <string name="hello">Hello,您好</string>
+    <string name="wc_name">欢迎进入自助收银模式</string>
+    <string name="gotojs">现在开始为您收银</string>
+    <string name="start_js">开始自助收银</string>
+    <string name="tips_cancel">取消</string>
+    <string name="tips_confirm">确定</string>
+    <string name="shop_car_vip_pay_tips">请输入会员号或扫描会员码</string>
+    <string name="connect_reader">请连接读卡器</string>
+    <string name="cashiername">该机器未在系统注册，请联系管理员注册</string>
+    <string name="logintitle">智慧零售-无人超市系列</string>
+    <string name="accessibility_service_desc">辅助完成应用自动更新安装，需要模拟点击安装按钮</string>
+    <string name="manucasher">自助收银</string>
+    <string name="ManualCheckout">人工收银</string>
+    <string name="store">门店</string>
+    <string name="settings">设置</string>
+    <string name="server_address">服务器地址:</string>
+    <string name="open">打开</string>
+    <string name="close">关闭</string>
+    <string name="onecard">连接一卡通:</string>
+    <string name="tcp_read">TCP读卡器:</string>
+    <string name="printmarch">小票机:</string>
+    <string name="exittime">收银倒计时(秒):</string>
+    <string name="config">确定</string>
+    <string name="connect_print_success">小票机已连接</string>
+    <string name="print_connect_err">小票机连接失败</string>
+    <string name="checkupdate">检查更新</string>
+    <string name="loyout">退出登陆</string>
+    <string name="rradtip">请添加完商品后点击下方去支付按钮进行支付</string>
+    <string name="cancelpay">取消结算</string>
+    <string name="totalcount">总数:</string>
+    <string name="totalmoney">合计：</string>
+    <string name="exit">退出</string>
+    <string name="readproduct">读取商品</string>
+    <string name="gottopay">去支付</string>
+    <string name="pay">支付</string>
+    <string name="payTip">请将二维码对准扫描区</string>
+    <string name="paytype">支持如下支付方式</string>
+    <string name="payqrcodetip">请出示您的微信或者支付宝的付款码,对准扫码口,进行付款。</string>
+    <string name="paymoney">实付金额:</string>
+    <string name="cancelpaybtn">取消</string>
+    <string name="noproduct">\"该门店没有对应的商品,如需支付请点击下方去支付按钮\"</string>
+    <string name="searchproduct">正在查询商品....</string>
+    <string name="daojishi">倒计时:</string>
+    <string name="productnotempty">商品信息不能为空</string>
+    <string name="youhui">优惠金额:</string>
+    <!-- Setting -->
+
+</resources>

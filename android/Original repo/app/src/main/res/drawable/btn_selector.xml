@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 点击时 -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp" />
+            <solid android:color="#388E3C" /> <!-- 深绿色 -->
+            <stroke android:width="2dp" android:color="#2E7D32" />
+            <padding android:left="16dp" android:right="16dp" android:top="8dp" android:bottom="8dp" />
+        </shape>
+    </item>
+    <!-- 禁用时 -->
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp" />
+            <solid android:color="#CCCCCC" /> <!-- 灰色 -->
+            <stroke android:width="2dp" android:color="#AAAAAA" />
+            <padding android:left="16dp" android:right="16dp" android:top="8dp" android:bottom="8dp" />
+        </shape>
+    </item>
+    <!-- 常态 -->
+    <item android:drawable="@drawable/btn_shape" />
+</selector>

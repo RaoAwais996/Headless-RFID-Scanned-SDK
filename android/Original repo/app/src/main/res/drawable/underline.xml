@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 边框颜色值 -->
+    <item>
+        <shape>
+            <solid android:color="@color/grey_400" /><!--下划线颜色-->
+        </shape>
+    </item>
+    <item android:bottom="4px"> <!--下划线厚度-->
+        <shape>
+            <solid android:color="@color/grey_50" /><!--背景色 不能透明否则会显示上面的下划线颜色-->
+        </shape>
+    </item>
+
+
+</layer-list>
